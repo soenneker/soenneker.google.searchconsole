@@ -47,6 +47,6 @@
 
     <ItemGroup>
         <PackageReference Include="Google.Apis.SearchConsole.v1" Version="1.78.0.4336" />
-        <PackageReference Include="Soenneker.Google.Credentials" Version="11.0.2709" />
+        <PackageReference Include="Soenneker.Google.Credentials" Version="11.0.2710" />
     </ItemGroup>
 </Project>
